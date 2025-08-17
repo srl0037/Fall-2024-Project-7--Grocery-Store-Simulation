@@ -1,0 +1,5 @@
+013000451604	Beans	0.99	1.53	25	Heinz_Vegetarian_Beans	
+222333444555	Tuna	0.79	1.17	20	Chicken_of_the_sea_7_oz	
+876876876876	Corn	0.49	0.99	50	Publix_creamed_corn_14_oz 
+765765765765	Carrots 0.67 1.19 40 Publix_carrots_16_oz 
+789968000023	Beans	1.79	2.75	40	Heinz_Baked_Beans_14_oz 
